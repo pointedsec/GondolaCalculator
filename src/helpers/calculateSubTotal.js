@@ -1,7 +1,11 @@
+import { parseAmount, parseQuantity, roundAmount } from "./orderCalculations.js";
+
 export function calculateSubTotal(productos) {
-    let total = 0
-    productos.forEach((producto) => {
-        total = total + parseFloat(producto.precio)
-    })
-    return total
+  return roundAmount(
+    productos.reduce(
+      (total, producto) =>
+        total + parseAmount(producto.precio) * parseQuantity(producto.cantidad ?? 1),
+      0,
+    ),
+  );
 }

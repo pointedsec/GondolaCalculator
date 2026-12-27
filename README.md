@@ -1,57 +1,69 @@
-# GondolaCalculator
+# Góndola Calculator 🍕
 
-## Descripción
+Una calculadora de pedidos grupales para la Pizzería Góndola. Permite saber **cuánto paga cada persona, cuánto dinero falta y qué cambio hay que devolver** sin pulsar ningún botón de calcular: todo se actualiza mientras escribes.
 
-El proyecto **GondolaCalculator** 🍕, creado por Andrés 👨‍💻, surge como una solución para simplificar y agilizar el proceso de cálculo de pedidos en la **Pizzería Gondola** 🍽️. La idea detrás de esta aplicación es proporcionar a los clientes una herramienta fácil de usar que les permita calcular individualmente el costo de su pedido, incluyendo el subtotal, el cambio o el dinero que deben 💰, y el total final. Esto surge como respuesta a un altercado previo relacionado con los cálculos de los cambios al hacer un pedido, lo que dejó claro la necesidad de una solución más eficiente y precisa.
+## Funcionalidades
 
-## Características
+- **Cálculo en tiempo real** de subtotales, totales individuales, dinero aportado, deuda y cambio.
+- **Personas y productos editables**, con cantidades y precios unitarios independientes.
+- **Gastos compartidos**: el envío se reparte a partes iguales y el descuento se prorratea según el subtotal de productos.
+- **Dos modos de reparto**: cada persona paga sus productos o el total se divide entre todo el grupo.
+- Acción rápida **«Pone lo exacto»** para saldar la cuenta de una persona.
+- **Resumen para WhatsApp**, con el detalle de cada persona y la cuenta general.
+- **Exportación CSV** compatible con hojas de cálculo.
+- **Guardado automático en el navegador** para no perder el pedido al recargar.
+- Diseño responsive, modo claro/oscuro y confirmaciones antes de borrar datos.
 
-- **Cálculo Personalizado:** GondolaCalculator permite a cada cliente ingresar los ítems de su pedido con sus respectivos precios. A medida que se agregan elementos, la aplicación calcula automáticamente el subtotal acumulado.
+Los datos se almacenan únicamente en `localStorage`; no se envían a ningún servidor.
 
-- **Gestión de Cambio:** La aplicación también tiene la capacidad de calcular el cambio exacto que debe recibir un cliente si paga con una cantidad mayor al total del pedido.
+## Tecnologías
 
-- **División de Pedidos:** Para grupos que comparten una pizza, GondolaCalculator ofrece la opción de dividir el costo total equitativamente entre los comensales.
+- React 18
+- Vite
+- Tailwind CSS
+- React Icons
+- React Toastify
 
-- **Total del Pedido:** Además de proporcionar el subtotal y el cambio, la aplicación muestra el monto total del pedido, lo que brinda a los clientes una visión completa de su compra.
+## Puesta en marcha
 
-## Cómo Usar
-
-1. Clona este repositorio en tu máquina local:
+1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/tu-usuario/GondolaCalculator.git
-   ```
-
-2. Accede al directorio del proyecto:
-
-   ```bash
+   git clone https://github.com/pointedsec/GondolaCalculator.git
    cd GondolaCalculator
    ```
 
-3. Instala las dependencias necesarias:
+2. Instala las dependencias:
 
    ```bash
    npm install
    ```
 
-4. Inicia el servidor de desarrollo:
+3. Inicia el servidor de desarrollo:
 
    ```bash
    npm run dev
    ```
 
-5. Abre tu navegador y ve a `http://localhost:3000` para acceder a GondolaCalculator.
+4. Abre la dirección que muestre Vite, normalmente `http://localhost:5173`.
+
+## Comandos
+
+```bash
+npm run dev       # Desarrollo
+npm run build     # Build de producción
+npm run preview   # Previsualizar el build
+npm run lint      # Comprobación de ESLint
+```
 
 ## Despliegue
 
-El proyecto GondolaCalculator ha sido desplegado en **Vercel** 🚀, lo que significa que puedes acceder a la aplicación en línea en cualquier momento. Puedes encontrar la versión desplegada en el siguiente enlace: [GondolaCalculator en Vercel](https://gondola-calculator.vercel.app/).
+La aplicación está publicada en Vercel: [Góndola Calculator](https://gondola-calculator.vercel.app/).
 
 ## Contribuciones
 
-¡Se agradecen las contribuciones para mejorar y expandir GondolaCalculator! Si tienes ideas para nuevas características, mejoras de rendimiento o correcciones de errores, no dudes en abrir un problema o enviar una solicitud de extracción en el repositorio.
+Las mejoras son bienvenidas. Abre una issue o envía una pull request con tu propuesta.
 
 ## Contacto
 
-Si tienes alguna pregunta, comentario o sugerencia sobre GondolaCalculator, no dudes en ponerte en contacto con el creador, Andrés, a través de su dirección de correo electrónico: pointed@parguelassinfronteras.com
-
-¡Esperamos que GondolaCalculator simplifique tus cálculos de pedidos en la Pizzería Gondola y haga que tu experiencia sea mucho más placentera! 🍽️🍕💰
+Proyecto creado por Andrés. Para sugerencias o comentarios: **pointed@parguelassinfronteras.com**.
